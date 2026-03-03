@@ -1,0 +1,55 @@
+.support-page {
+  background: #121212;
+  color: white;
+  min-height: 100vh;
+}
+
+
+.support-hero {
+  background: linear-gradient(to bottom, #1db954, #121212);
+  padding: 80px 24px;
+  text-align: center;
+}
+
+.support-hero h1 {
+  font-size: 48px;
+  font-weight: 900;
+}
+
+.support-search {
+  margin-top: 24px;
+  width: 420px;
+  max-width: 90%;
+  padding: 14px 20px;
+  border-radius: 999px;
+  border: none;
+  font-size: 16px;
+}
+
+
+.support-categories {
+  padding: 60px 24px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.support-card {
+  background: #181818;
+  padding: 24px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.support-card:hover {
+  background: #242424;
+}
+
+
+.support-topics {
+  padding: 60px 24px;
+}
+
+.support-topics li:hover {
+  color: #1db954;
+}

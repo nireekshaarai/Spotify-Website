@@ -1,0 +1,65 @@
+
+ .playlist-page {
+  font-family: "Arial", sans-serif;
+  color: white;
+  padding: 20px;
+  background: linear-gradient(135deg, #1DB954 0%, #191414 100%);
+  min-height: 100vh;
+}
+
+
+.playlist-header {
+  display: flex;
+  gap: 30px;
+  align-items: flex-end;
+  margin-bottom: 40px;
+}
+
+.playlist-image img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+
+.playlist-info .playlist-type {
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.playlist-info .playlist-title {
+  font-size: 48px;
+  margin: 0;
+  font-weight: bold;
+}
+
+.playlist-info .playlist-desc {
+  font-size: 16px;
+  margin: 10px 0;
+  opacity: 0.8;
+}
+
+.playlist-info .playlist-count {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.play-button {
+  margin-top: 15px;
+  padding: 12px 30px;
+  background-color: #1DB954;
+  border: none;
+  border-radius: 50px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.play-button:hover {
+  background-color: #1ed760;
+  transform: scale(1.05);
+}

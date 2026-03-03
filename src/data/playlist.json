@@ -1,0 +1,57 @@
+{
+  "name": "Trending songs",
+  "description": "Popular tracks you can’t stop listening to",
+  "image": "https://i.scdn.co/image/ab67706f00000002b2bcb6b1f4c6d9b7a4e7c8d9",
+  "tracks": [
+    {
+      "id": 1,
+      "title": "Aaya Sher",
+      "artist": "Anirudh Ravichander",
+      "album": "The Paradise",
+      "duration": "3:21"
+    },
+    {
+      "id": 2,
+      "title": "Bairi",
+      "artist": "Virat, Pradeep Solanki",
+      "album": "Bairi",
+      "duration": "4:05"
+    },
+    {
+      "id": 3,
+      "title": "Ek Din",
+      "artist": "Arijit Singh",
+      "album": "Ek Din",
+      "duration": "3:48"
+    },
+    {
+      "id": 4,
+      "title": "Bairan",
+      "artist": "Banjaare",
+      "album": "Bairan",
+      "duration": "4:10"
+    },
+     {
+      "id": 5,
+      "title": "For a Reason",
+      "artist": "Karan Aujla",
+      "album": "For a reason",
+      "duration": "4:21"
+    },
+     {
+      "id": 5,
+      "title": "Mansilayo",
+      "artist": "Anirudh Ravichander",
+      "album": "The Paradise",
+      "duration": "3:21"
+    },
+     {
+      "id": 6,
+      "title": "Shape opf You",
+      "artist": "Ed Sheeran",
+      "album": "The Paradise",
+      "duration": "5:21"
+    }
+
+  ]
+}

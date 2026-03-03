@@ -1,0 +1,40 @@
+.download-page {
+  padding: 60px 20px;
+  text-align: center;
+  font-family: "Arial", sans-serif;
+  background-color: #121212; 
+  color: white;
+  min-height: 100vh;
+}
+
+.download-page h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.download-page p {
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+}
+
+.download-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.download-buttons a {
+  padding: 15px 25px;
+  background-color: #1DB954; /* Spotify green */
+  color: white;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: bold;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.download-buttons a:hover {
+  background-color: #1ed760;
+  transform: scale(1.05);
+}
